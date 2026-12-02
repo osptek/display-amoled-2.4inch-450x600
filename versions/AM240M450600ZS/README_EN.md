@@ -47,6 +47,7 @@
 | Adapter materials | [`未标题-1.png`](./adapter/%E6%9C%AA%E6%A0%87%E9%A2%98-1.png) |
 | Adapter materials | [`AM240M450600ZS转接板V1.2(1).pdf`](./adapter/AM240M450600ZS%E8%BD%AC%E6%8E%A5%E6%9D%BFV1.2%281%29.pdf) |
 | Adapter materials | [`AM240M450600ZS转接板V1.2.step`](./adapter/AM240M450600ZS%E8%BD%AC%E6%8E%A5%E6%9D%BFV1.2.step) |
+| Adapter materials | [`连线示例图片.jpg`](./adapter/%E8%BF%9E%E7%BA%BF%E7%A4%BA%E4%BE%8B%E5%9B%BE%E7%89%87.jpg) |
 
 ## Repository layout
 
