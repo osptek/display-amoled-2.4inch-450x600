@@ -51,7 +51,7 @@ Repo id: `display-amoled-2.4inch-450x600`
       <br>
       <b>AM240M450600ZS</b>
       <br>
-      <sub>RM690B0 · SPI/MCU/MIPI · Touch — · <a href="./versions/AM240M450600ZS/">Full docs →</a></sub>
+      <sub>RM690B0 · SPI/MCU/MIPI · Touch GTW623 · <a href="./versions/AM240M450600ZS/">Full docs →</a></sub>
     </td>
     <td></td>
   </tr>
@@ -61,7 +61,7 @@ Repo id: `display-amoled-2.4inch-450x600`
 
 | Version | Driver IC | Touch IC | Interface | |
 | :--- | :--- | :--- | :--- | :--- |
-| AM240M450600ZS | RM690B0 | — | SPI/MCU/MIPI | [Full docs](./versions/AM240M450600ZS/) |
+| AM240M450600ZS | RM690B0 | GTW623 | SPI/MCU/MIPI | [Full docs](./versions/AM240M450600ZS/) |
 
 </sub>
 

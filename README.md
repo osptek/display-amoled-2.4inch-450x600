@@ -51,7 +51,7 @@
       <br>
       <b>AM240M450600ZS</b>
       <br>
-      <sub>RM690B0 · SPI/MCU/MIPI · 触摸 — · <a href="./versions/AM240M450600ZS/">完整资料 →</a></sub>
+      <sub>RM690B0 · SPI/MCU/MIPI · 触摸 GTW623 · <a href="./versions/AM240M450600ZS/">完整资料 →</a></sub>
     </td>
     <td></td>
   </tr>
@@ -61,7 +61,7 @@
 
 | 版本 | 驱动 IC | 触摸驱动 | 接口 | |
 | :--- | :--- | :--- | :--- | :--- |
-| AM240M450600ZS | RM690B0 | — | SPI/MCU/MIPI | [完整资料](./versions/AM240M450600ZS/) |
+| AM240M450600ZS | RM690B0 | GTW623 | SPI/MCU/MIPI | [完整资料](./versions/AM240M450600ZS/) |
 
 </sub>
 

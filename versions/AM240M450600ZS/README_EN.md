@@ -9,6 +9,7 @@
 <p align="center">
   <img alt="Interface: SPI/MCU/MIPI" src="https://img.shields.io/badge/Interface-SPI%20%C2%B7%20MCU%20%C2%B7%20MIPI-27AE60?style=flat-square" />
   <img alt="Driver: RM690B0" src="https://img.shields.io/badge/Driver-RM690B0-E7352C?style=flat-square" />
+  <img alt="Touch: GTW623" src="https://img.shields.io/badge/Touch-GTW623-F39C12?style=flat-square" />
 </p>
 
 <p align="center"><img alt="OSPTEK 2.4&quot; 450×600 AMOLED module product image" src="./images/PNG-1.png" width="640" /></p>
@@ -34,7 +35,7 @@
 | Active area | 36.72 x 48.96 mm |
 | Interface | SPI/MCU/MIPI |
 | Driver IC | RM690B0 |
-| Touch IC | — |
+| Touch IC | GTW623 |
 
 > Full outline, FPC definition, power, and timing follow the product datasheet / driver IC datasheet.
 

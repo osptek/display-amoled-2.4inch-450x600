@@ -9,6 +9,7 @@
 <p align="center">
   <img alt="Interface: SPI/MCU/MIPI" src="https://img.shields.io/badge/Interface-SPI%20%C2%B7%20MCU%20%C2%B7%20MIPI-27AE60?style=flat-square" />
   <img alt="Driver: RM690B0" src="https://img.shields.io/badge/Driver-RM690B0-E7352C?style=flat-square" />
+  <img alt="Touch: GTW623" src="https://img.shields.io/badge/Touch-GTW623-F39C12?style=flat-square" />
 </p>
 
 <p align="center"><img alt="OSPTEK 2.4 寸 450×600 AMOLED 模组宣传图" src="./images/PNG-1.png" width="640" /></p>
@@ -34,7 +35,7 @@
 | 有效显示区域 | 36.72 x 48.96 mm |
 | 接口 | SPI/MCU/MIPI |
 | 驱动 IC | RM690B0 |
-| 触摸驱动 | — |
+| 触摸驱动 | GTW623 |
 
 > 完整外形尺寸、FPC 定义、供电与时序以产品规格书 / 驱动手册为准。
 
